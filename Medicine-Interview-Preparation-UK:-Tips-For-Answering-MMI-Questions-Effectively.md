@@ -54,7 +54,7 @@
 <p style="text-align: justify;"><strong>4. How can UK interview preparation improve my confidence?</strong></p>
 <p style="text-align: justify;">Regular UK interview preparation gives you opportunities to practise under interview-style conditions. This can make it easier to organise your thoughts and communicate confidently when facing unfamiliar questions.</p>
 <p style="text-align: justify;"><strong>5. Where can I find help with medical school interview preparation?</strong></p>
-<p style="text-align: justify;">Med School Entry offers resources and support for students preparing for medical school interviews. Visit https://course.medschoolentry.uk to learn more about available interview preparation options.</p>
+<p style="text-align: justify;">Med School Entry offers resources and support for students preparing for medical school interviews. Visit https://medschoolentry.uk/ to learn more about available interview preparation options.</p>
 <p style="text-align: justify;"><strong>Prepare With a Structured Approach</strong></p>
 <p style="text-align: justify;">Successful medical interviews require more than knowing what to say. Candidates need to demonstrate communication, empathy, reasoning, professionalism, and the ability to stay calm when faced with challenging situations.</p>
 <p style="text-align: justify;">With consistent practice, realistic mock interviews, and effective <strong>Medicine Interview Preparation UK</strong>, students can approach MMI stations with greater confidence. A structured medicine interview preparation course can also help identify weaknesses and improve responses before the real interview.</p>
